@@ -11,7 +11,7 @@ $classes = match(trim($status ?? '')) {
 };
 @endphp
 
-<span {{ $attributes->merge(['class' => "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border $classes"]) }}>
-    <span class="w-1.5 h-1.5 rounded-full mr-1.5 bg-current opacity-75"></span>
-    {{ $status }}
+<span {{ $attributes->merge(['class' => "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border whitespace-nowrap shadow-2xs $classes"]) }}>
+    <span class="w-1.5 h-1.5 rounded-full mr-1.5 bg-current opacity-85"></span>
+    <span>{{ $status }}</span>
 </span>

@@ -1,0 +1,872 @@
+E-r A PROJECT REPORT
+ON
+Employee Task & Project Management System                                            Employee Task & Project Management System
+SUBMITTED BY
+Ms. Candidate / Student
+ACADEMIC YEAR 2025-26
+M.S.C IT SEM 4
+UNDER THE GUIDANCE OF
+Project Guide & Faculty Mentors
+SMT.C.Z.M. GOSRANI BCA & M.SC. (IT & CA)
+College JAMNAGAR SUBMITTEDTO
+SAURASHTRAUNIVERSITY-RAJKOT
+A PROJECTREPORT ON
+Employee Task & Project Management System
+Employee Task & Project Management System
+SUBMITTEDBY
+Ms. Candidate / Student
+ACADEMIC YEAR 2025-26
+M.S.C IT SEM 4
+UNDERTHEGUIDANCEOF
+Project Guide & Faculty Mentors
+SMT.C.Z.M.GOSRANIBCA & M.SC. (IT & CA)COLLEGE JAMNAGAR
+SUBMITTED TO
+SAURASHTRAUNIVERSITY-RAJKOT
+ABSTRACT
+The Employee Task & Project Management System (Employee Task & Project Management System) is a modern, web-based application designed to simplify project management operations. With increasing demand for digital health solutions, this platform offers a convenient way for team members to book appointments, assignees to manage their schedules, and pharmacies to handle task issue requests.
+The system provides a user-friendly interface featuring detailed assignee profiles, sprint backlog listings with task issue catalogs, and a comprehensive admin dashboard. It ensures an effortless experience for all user roles: Team Members, Developer / Assignees, and Admin.
+This platform is built with a strong Backend architecture (Node.js/Express) and a responsive Frontend (React), connected by a reliable PostgreSQL database. It features secure authentication, real-time data updates, and efficient workflow management.
+Overall, Employee Task & Project Management System bridges the gap between traditional software engineering services and digital accessibility, offering a faster, safer way to manage health needs. It provides a foundation for future enhancements such as AI diagnosis and mobile app integration.
+ACKNOWLEDGEMENT
+I feel great pleasure in submitting this project report as a part of my M.Sc. Semester 4 curriculum. A practical study plays an important role.
+For the successful completion of my project.
+I would especially like to thank my parents for their support and unconditional help. I would also like to thank my Project Guide, Khushal Rajani, for constant support and help in the implementation of this project.I am also thankful to our Principal, Ms. Hetal G. Savla, for all the facilities provided throughout the semester.
+Lastly, I would also like to thank the faculties and staff members of Smt. C.Z.M. Gosrani B.C.A. College, Jamnagar.
+PROJECT PROFILE
+STUDENTINFORMATION
+NameCandidate / Student
+Enrollment NumbersETPMS-2025-001
+PROJECTDETAILS
+Project Title
+Employee Task & Project Management System
+Duration
+4 Months (16 Weeks)
+Name of Project
+ETPMS Platform
+Platform
+Laravel 11/13, Livewire 4, Tailwind CSS, MongoDB
+Team Size
+1 - 2
+GUIDEINFORMATION
+Name of GuideProject Guide & Faculty Mentors
+Mr. Shaunak Purohit
+INDEX
+Chapter
+Title
+Page No.
+1
+Overview of the accepted SDLC Model
+01
+2
+Requirement Gathering and Analysis
+02
+2.1 Organization Details
+02
+2.2 meetings
+02
+2.3 type of project
+03
+2.3 method of the collecting requirements
+03
+3
+System Required Specification
+04
+3.1 introduction
+04
+3.1.1. Purpose
+05
+3.1.2 Scope
+06
+3.1.3 Operating Environment
+08
+3.1.4 User classes
+10
+3.2 System Modules
+11
+3.3ExternalInterfaceRequirements
+11
+3.3.1HardwareInterfaceRequirements
+12
+3.3.2SoftwareInterfaceRequirements
+12
+3.3.3UserInterfaceRequirements
+12
+3.4Non-functional Requirements
+12
+3.4.1PerformanceRequirements
+13
+3.4.2SecurityRequirements
+13
+3.5FeasibilityStudy
+14
+3.5.1OperationalFeasibilityStudy
+14
+3.5.2TechnicalFeasibilityStudy
+14
+3.5.3EconomicFeasibilityStudy
+15
+3.5.4ScheduleFeasibilityStudy
+15
+4
+System Analysis and Modelling
+16
+4.1Normalization
+16
+4.2DataDictionary
+16
+4.3DataFlowDiagram
+17
+4.4 E-R Diagram
+20
+4.5Use-case Diagram
+25
+4.6GanttChart
+27
+5
+Test Cases
+31
+6
+Screenshots
+34
+7
+Limitations and Future Enhancements
+45
+8
+Conclusion
+46
+9
+References AND Bibliography
+47
+CHAPTER1
+INTRODUCTION
+The software engineering industry relies heavily on efficient information management to ensure smooth operations and high-quality team member care. Employee Task & Project Management System is a comprehensive web application specifically designed to address the complexities associated with project management administration, assignee scheduling, and sprint backlog management. Unlike traditional software engineering systems, which often operate in isolated silos, Employee Task & Project Management System integrates all these functionalities into a single, unified platform. This allows team members to access a wide range of services remotely, including appointment booking, task issue ordering, and real-time updates on project management facilities. By centralizing information, the system ensures data consistency across all modules, significantly reduces manual errors, and streamlines administrative processes. Moreover, it enhances the overall team member experience by providing timely notifications, easy access to medical records, and a user-friendly interface, ultimately contributing to more efficient project management operations and improved software engineering delivery.
+OVERVIEWOFTHEACCCEPTEDSDLCMODEL
+The Software Development Life Cycle(SDLC)involves the following key phases:
+Planning and requirement: Define project goals, requirements, and timelines.
+Design: Create system architecture, database schema, and UI designs.
+Development: Write code, implement features, and integrate technologies.
+Testing: Thoroughly test the system for bugs and functionality.
+Deployment: Prepare and deploy the PMS on a web server.
+Maintenance: Provide on going support and address feedback for improvements.
+CHAPTER 2
+REQUIREMENT GATHERING AND ANALYSIS
+2.1 Organization details
+Name of organization:
+Siddhi Vinayak Ivf & Chidren Project Management
+Brief details of the organization:
+Our organization is a project management management platform dedicated to providing efficient, reliable, and team member-centered software engineering services, ensuring a seamless, fast, and convenient experience for team members, assignees, and administrative staff.
+2.2 Meetings
+Meeting with an Owner:
+Name of the Owner:
+Dr. suresh Thaker
+Requirements of the Owner in their own words:
+User-friendly project management management system with intuitive navigation.
+Detailed team member records and accurate medical information management.
+Mobile-responsive design for seamless access across devices (assignees, staff, and team members).
+2.3  Type of project
+Web-Based project management management Project
+2.4 Method of collecting requirements
+Meeting
+Interviews
+CHAPTER3 SYSTEM REQUIREMENT SPECIFICATION
+3.1 Introduction
+•    The digitalization of software engineering services has significantly  transformed
+the medical industry, offering team members the convenience of accessing
+medical care from anywhere at any time. The Employee Task & Project Management System
+System is developed to meet the growing demand for accessible
+software engineering  by providing a user-friendly, responsive, and secure platform.
+Team Members can easily view assignees, book appointments, request task issues
+from pharmacies, and manage their software engineering without the need to
+physically wait in long project management queues.
+3.1.1 Purpose
+•1. Team Member Management
+: Efficiently manage team member information, appointments, and medical history.
+• 2. User-Friendly Platform:
+Create accessible interfaces for easy appointment booking and task issue requests.
+•    3. Wide Range of Services:
+Offer a comprehensive platform integrating assignees across multiple
+departments    and a full-fledged sprint backlog system.
+• 4. Mobile Compatibility:
+Ensure the website is highly responsive and mobile-friendly.
+• 5. Team Member Engagement
+: Improve interaction between assignees and team members through
+smooth appointment scheduling and direct messaging.
+• 6. Deployment Ease:
+Simplify project deployment on web servers and cloud platforms.
+• 7. Maintenance and Scalability:
+Support ongoing maintenance, secure health data storage, and future scalability.
+3.1.2 Scope
+• Scalability:
+The system will be scalable to accommodate future growth in team member
+volume, clinic  branches, and medical data.
+• Software Engineering Management:
+◦ Developer / Assignees & Departments:
+Organization of medical professionals into distinct departments
+(e.g., Pediatrics, Gynaecology) for easier navigation and booking.
+◦ Sprint Backlog & Task Issues:
+Detailed records of task issues, stock availability, and online
+task issue requests.
+•  Mobile Compatibility
+Fully responsive design ensuring the website functions seamlessly on
+mobile and tablet devices.
+• Security:
+Ongoing enhancements to ensure strict data security and team member
+privacy compliance.
+• User Management:
+Manage user authentication, role-based access control (Admin,
+Developer / Assignee, Team Member), and authorization on improving usability.
+3.1.3 Operating Environment
+• Web Server:
+A Node.js environment (e.g., Express server) is required to host
+and  serve the backend application.
+• Project Languages:
+The software is developed using a combination of TypeScript,
+React (Frontend), Node.js (Backend), HTML, and CSS (Tailwind)
+ensuring compatibility across most web browsers and devices.
+• Operating System:
+The choice of the operating system for the server (e.g., Linux,
+Windows) should be compatible with the selected software components.
+• Browser Compatibility:
+Ensure that it is compatible with common web browsers like
+Google Chrome, Mozilla Firefox, and Apple Safari.
+• Hardware Resources:
+Hardware resources such as CPU, RAM, and storage should meet
+the system’s performance and heavy database operations.
+• Network Connectivity:
+The server should have a stable internet connection for client access
+and real-time data synchronization.
+• Database Server:
+A relational database server (e.g., PostgreSQL or SQLite via Drizzle ORM)
+is necessary to firmly store and manage medical records ..
+3.1.4 User Classes
+• Admin
+◦ The admin can login and manage the entire system.
+◦ The admin can add, update, delete, and view assignees.
+◦ The admin can view all appointments and assign assignees to appointments.
+◦ The admin can update appointment status.
+◦ The admin can manage pharmacies and task issues.
+◦ The admin can view incoming task issue requests and messages.
+• Developer / Assignee
+◦ The assignee can login securely.
+◦ The assignee can view their assigned appointments.
+◦ The assignee can view team member details regarding their appointments.
+◦ The assignee can update appointment status (e.g., completed, cancelled).
+• User (Team Member)
+◦ The user can view available assignees and their specialties.
+◦ The user can book an appointment with a specific department or assignee.
+◦ The user can view available pharmacies and browse task issues.
+◦ The user can request task issues online.
+◦ The user can send contact messages/feedback.
+◦ The user can view platform services and about us information.
+3.2 System Modules
+• User/Team Member Module
+◦ View Developer / Assignees.
+◦ Book Appointment.
+◦ Request Task Issue.
+◦ Send Message.
+• Developer / Assignee Module
+◦ View assigned appointments.
+◦ View team member details.
+◦ Manage/Update appointment status.
+• Admin Module
+◦ Manage Developer / Assignees (Add/Update/Delete).
+◦ Manage Sprint Backlog & Task Issues (Add/Update/Delete).
+◦ Manage Appointments (Assign/Update).
+• Appointment Module
+◦ Create appointment.
+◦ Update appointment status.
+◦ View appointments.
+• Sprint Backlog Module
+◦ View task issues.
+◦ Request task issues.
+◦ Update task issue request status.
+3.3 External Interface Requirements
+3.3.1 Hardware Interface Requirements
+▪ Server Hardware:
+Adequate CPU, RAM, and storage for the website API and robust database.
+▪ Network Connectivity:
+Reliable, high-speed internet connection for team member-server communication.
+• Storage:
+Sufficient block space for team member data storage, prescriptions, and
+encrypted backups.
+• User Devices:
+Compatible hardware (smartphones, laptops, PCs) for accessing the web portal.
+3.3.2 Software Interface Requirements
+• Operating System:
+Compatibility with common server environments like Ubuntu/Linux.
+• Database:
+Integration with PostgreSQL for stable and relational data management.
+• Programing Language:
+Support for TypeScript/JavaScript runtimes.
+• Browser Compatibility:
+Ensure full usability on popular modern web browsers.
+• Web Server:
+Environment capable of running Node.js / Express web servers.
+3.3.3 User Interface Requirements
+• The user interface must be modern, clinical, intuitive, and fully
+responsive, providing a seamless software engineering experience across all devices.
+It should feature easy navigation, clear access to assignee profiles with
+high-quality images, and prominent calls-to-action for booking appointments.
+The design will focus on simplicity, trust, and accessibility, ensuring team members
+can quickly find medical help, apply filters, and request task issues effortlessly,
+all while maintaining a visually appealing and comforting layout.
+3.4 Non-functional Requirements
+3.4.1 Performance Requirements
+• Responsive user interface with minimal to zero latency.
+• Efficient database queries and effective indexing for fast data retrieval.
+• Fast and accurate specialty/assignee search functionality.
+• Cross-browser and mobile-first compatibility.
+• Efficient database backup and disaster recovery processes.
+3.4.2 Security Requirements
+• Encryption for sensitive team member data in transit (HTTPS/SSL) and at rest.
+• Secure session management and password hashing (e.g., scrypt).
+• Strict user privacy and software engineering data protection compliance.
+• Robust role-based user authentication and authorization (Passport.js).
+3.5 Feasibility Study
+3.5.1 Operational Feasibility Study
+• Operational feasibility is the measure of how well a proposed system
+solves the project management management problems and takes advantage of the
+digital health opportunities identified during scope definition and how it
+satisfies the medical staff and team member requirements identified in
+the requirements analysis phase.
+3.5.2 Technical Feasibility Study
+•  Technical feasibility study assesses if the Employee Task & Project Management System project can
+be effectively developed and implemented with the robust React, Node.js,
+and PostgreSQL technology stack, available resources, and modern web
+development expertise.
+3.5.3 Economic Feasibility Study
+• Economic feasibility study evaluates if the Employee Task & Project Management System project makes
+financial sense by comparing deployment/server costs to expected
+benefits, improved project management workflow, and returns on investment (ROI).
+It guides decisions on project sustainability.
+3.5.4 Schedule Feasibility Study
+• Schedule feasibility evaluates if the Employee Task & Project Management System project can realistically
+meet its proposed development and deployment timelines, considering
+available software developers and hardware constraints. It ensures effective
+web project planning and milestone tracking.
+CHAPTER4
+SYSTEMANALYSIS ANDMODELING
+4.1 Normalization
+▪ Un-Normalization
+Id
+Project
+IssueKey
+Type
+Assignee
+Reporter
+1
+Employee Platform (EMP)
+EMP-101
+Task
+David Miller
+Sarah Admin
+2
+Employee Platform (EMP)
+EMP-102
+Story
+Alex Rivera
+Michael Scott
+▪ 1st Normal Form:
+1) Table Name: UsersPrimary Key: Id (Auto Increment)
+Id (PK)
+Username
+Name
+Role
+Email
+1
+admin
+Sarah Admin
+Admin
+admin@etpms.com
+2
+manager
+Michael Scott
+Project Manager
+manager@etpms.com
+2) Table Name: MessagesPrimary Key: Id (Auto Increment)
+Id (PK)
+Project Name
+Key
+Description
+1
+Employee Platform
+EMP
+Internal Task & Sprint Tracking Platform
+3) Table Name: PharmaciesPrimary Key: Id (Auto Increment)
+Id (PK)
+Team Name
+Department
+1
+Core Backend Team
+Software Engineering
+2
+Frontend Livewire Team
+Product UI
+▪ 2nd Normal Form:
+1) Table Name: Developer / AssigneesPrimary Key: Id (Auto Increment)Foreign Key: UserId
+Id (PK)
+Project_Id (FK)
+IssueKey
+Title
+Type
+Status
+1
+1
+EMP-101
+Setup MongoDB Collections
+Task
+Done
+2
+1
+EMP-102
+Kanban Drag and Drop
+Story
+In Progress
+2) Table Name: Task IssuesPrimary Key: Id (Auto Increment)Foreign Key: Sprint BacklogId
+Id (PK)
+Project_Id (FK)
+Sprint Name
+Status
+Goal
+RequiresPrescription
+1
+1
+Sprint 1 (Foundation)
+active
+Core models and board
+false
+2
+1
+Sprint 2 (Analytics)
+future
+Burndown charts and reports
+true
+3) Table Name: AppointmentsPrimary Key: Id (Auto Increment)Foreign Key: Developer / AssigneeId
+Id (PK)
+Issue_Id (FK)
+User_Id (FK)
+TimeSpent
+Description
+1
+2 (EMP-102)
+5 (Alex)
+240 mins
+Built Blade Kanban component
+2
+1 (EMP-101)
+3 (David)
+390 mins
+Configured MongoDB Eloquent models
+4) Table Name: Task IssueRequestsPrimary Key: Id (Auto Increment)Foreign Key: Sprint BacklogId, Task IssueId
+Id(AI)
+PharmacyId
+MedicineId
+CustomerName
+Status
+PaymentStatus
+1
+1
+1
+Rahul
+pending
+pending
+2
+2
+2
+Sita
+approved
+paid
+4.2 Data Dictionary
+▪ Users
+Sr.No.
+Column
+Data Type
+Allow Nulls
+Constraints
+1
+_id
+Serial
+NOT NULL
+Primary Key, Auto-Increment
+2
+name
+Text
+NOT NULL
+Unique
+3
+email
+Text
+NOT NULL
+4
+password
+Text
+NOT NULL
+Default: 'doctor' (enum)
+5
+role
+Text
+NOT NULL
+▪ Developer / Assignees
+Sr.No.
+Column
+Data Type
+Allow Nulls
+Constraints
+1
+_id
+Serial
+NOT NULL
+Primary Key, Auto-Increment
+2
+name
+Integer
+NOT NULL
+Foreign Key (Users)
+3
+key
+Text
+NOT NULL
+4
+specialization
+Text
+NOT NULL
+5
+department
+Text
+NOT NULL
+6
+experience
+Text
+NOT NULL
+7
+qualifications
+Text
+NOT NULL
+8
+contact
+Text
+NOT NULL
+9
+bio
+Text
+NOT NULL
+10
+image
+Text
+Allow NULL
+11
+isAvailable
+Boolean
+Allow NULL
+Default: true
+▪ Appointments
+Sr.No.
+Column
+Data Type
+Allow Nulls
+Constraints
+1
+_id
+Serial
+NOT NULL
+Primary Key, Auto-Increment
+2
+issue_key
+Text
+NOT NULL
+3
+type
+Text
+NOT NULL
+4
+status
+Text
+NOT NULL
+5
+priority
+Timestamp
+NOT NULL
+6
+department
+Text
+NOT NULL
+7
+doctorId
+Integer
+Allow NULL
+Foreign Key (Doctors)
+8
+status
+Text
+NOT NULL
+Default: 'pending' (enum)
+9
+message
+Text
+Allow NULL
+10
+createdAt
+Timestamp
+Allow NULL
+Default: Now()
+▪ Pharmacies
+Sr.No.
+Column
+Data Type
+Allow Nulls
+Constraints
+1
+Id
+Serial
+NOT NULL
+Primary Key, Auto-Increment
+2
+name
+Text
+NOT NULL
+3
+location
+Text
+NOT NULL
+4
+contact
+Text
+NOT NULL
+5
+image
+Text
+Allow NULL
+6
+description
+Text
+NOT NULL
+7
+isAvailable
+Boolean
+Allow NULL
+Default: true
+▪ Task Issues
+Sr.No.
+Column
+Data Type
+Allow Nulls
+Constraints
+1
+Id
+Serial
+NOT NULL
+Primary Key, Auto-Increment
+2
+pharmacyId
+Integer
+NOT NULL
+Foreign Key (Pharmacies)
+3
+name
+Text
+NOT NULL
+4
+description
+Text
+NOT NULL
+5
+price
+Text
+NOT NULL
+6
+stock
+Integer
+NOT NULL
+Default: 0
+7
+image
+Text
+Allow NULL
+8
+requiresPrescription
+Boolean
+Allow NULL
+Default: false
+▪ Task IssueRequests
+Sr.No.
+Column
+Data Type
+Allow Nulls
+Constraints
+1
+Id
+Serial
+NOT NULL
+Primary Key, Auto-Increment
+2
+pharmacyId
+Integer
+NOT NULL
+Foreign Key (Pharmacies)
+3
+medicineId
+Integer
+NOT NULL
+Foreign Key (Medicines)
+4
+customerName
+Text
+NOT NULL
+5
+customerPhone
+Text
+NOT NULL
+6
+customerAddress
+Text
+NOT NULL
+7
+status
+Text
+Allow NULL
+Default: 'pending' (enum)
+8
+paymentStatus
+Text
+Allow NULL
+Default: 'pending' (enum)
+9
+createdAt
+Timestamp
+Allow NULL
+Default: Now()
+4.2 Data  Flow Diagram
+Context Level (Level 0):At the highest level, the system receives inputs from users and interacts with the central database. Users include team members, assignees, and administrators. All requests and data flow from the user interface to the system, which processes the requests and stores relevant information in the database.
+Level 1:
+Authentication Process: Users first access the system via the login module. The authentication process verifies credentials before granting access.
+Dashboard Access: After successful login, users are directed to their respective dashboards.
+Appointment Processing: Team Members can schedule appointments, which are recorded in the database, while assignees and admins can view and manage these appointments.
+Task Issue and Request Processing: Users can request task issues, and the system ensures that the sprint backlog and admin receive and process these requests.
+The DFD ensures that data flow between users, processes, and the database is seamless and accurately represents how information is managed throughout the system.
+3.3 ER Diagram
+The Entity-Relationship (ER) Diagram describes the database structure and relationships between entities within the system. Key entities include:
+Users: Represents all team members, assignees, and admins.
+Developer / Assignees: Contains professional details of assignees, linked to users.
+Appointments: Stores appointment information between team members and assignees.
+Pharmacies: Represents sprint backlog information and associated task issues.
+Task Issues: Contains task issue details such as name, quantity, and price.
+Requests: Tracks task issue requests and approvals by the admin.
+Relationships:
+Each user is associated with a single assignee (1:1) where applicable.
+Each assignee can have multiple appointments (1:N).
+Each sprint backlog manages multiple task issues (1:N).
+The ER diagram ensures that the database is well-structured, minimizing redundancy and ensuring efficient data retrieval.
+3.4 Gantt Chart
+The project development schedule is planned over four months and represented in the Gantt chart as follows:
+Month 1: Requirement analysis and database design are completed, ensuring a solid foundation for system development.
+Month 2: Backend API development is performed, including modules for authentication, assignee management, and request handling.
+Month 3: Frontend development is carried out alongside the sprint backlog module, integrating the user interface with backend functionality.
+Month 4: System integration, testing, and documentation are completed to ensure a fully functional and reliable Employee Task & Project Management System Employee Task & Project Management System.
+The Gantt chart helps in monitoring project progress and ensures that all development stages are completed within the allocated timeline.
+CHAPTER 5 :Test Cases
+TEST CASE No. 1
+TEST CASE DESIGN DATE: 1/Feb/2026
+TEST TITLE: User Login Module Test
+TEST CASE EXECUTION DATE: 1/Feb/2026
+DESCRIPTION: In this test case user authentication would be verified.
+PRECONDITION: MongoDB seeded and Laravel web server active on port 8000.
+STEP
+No.
+TESTSTEP
+TESTDATA
+EXPECTEDRESULT
+ACTUALRESULT
+STATUS
+1
+Navigate to /login
+http://127.0.0.1:8000/login
+Login page is visible
+Same as Expected
+PASS
+2
+Enter credentials
+admin@etpms.com / password
+Form submitted
+Same as Expected
+PASS
+3
+Click Login
+Submit action
+Redirect to Dashboard
+Same as Expected
+PASS
+4
+Submit Button
+Button click
+Check credentials
+Same as Expected
+PASS
+TEST CASE No. 2
+TEST CASE DESIGN DATE: 5/Feb/2026
+TEST TITLE: Kanban Board Drag & Drop
+TEST CASE EXECUTION DATE: 5/Feb/2026
+DESCRIPTION: In this test case dragging issue cards across columns is tested.
+PRECONDITION: Kanban board page /board loaded.
+STEP
+No.
+TEST
+STEP
+TEST
+DATA
+EXPECTED
+RESULT
+ACTUAL
+RESULT
+STATUS
+1
+Navigate to /board
+/board
+Kanban board is visible
+Same As Expected
+PASS
+2
+Drag card EMP-102
+Move from To Do to In Progress
+Card snaps to In Progress
+Same As Expected
+PASS
+3
+Verify MongoDB
+Livewire hook
+Status updated to In Progress
+Same As Expected
+PASS
+CHAPTER6:Screenshots
+Home Page
+Description: The landing page allowing users to access services.
+Admin Login
+Description: Secure login page for administrators.
+Admin Dashboard
+Description: Dashboard showing project management overview.
+Sprint Backlog to use
+Admin Sprint Backlog Management
+Description: Admin interface to manage inventory and requests.
+Dr. Dashboard
+Description: Dr. can  manage  and see Appointment.
+CHAPTER 7
+LIMITATIONS AND FUTURE ENHANCEMENTS
+Limitations:
+Despite offering various useful features, the Employee Task & Project Management System has certain limitations. One of the major limitations is that the system requires a stable and active internet connection to function properly. In situations where internet connectivity is weak or unavailable, users may face difficulties in accessing team member records, appointment scheduling, and other project management services. This dependency on internet connectivity can affect the smooth operation of the system, especially in remote or rural areas. Another limitation of the system is the absence of an online payment gateway. Currently, team members are unable to make payments through digital modes such as credit cards, debit cards, or online wallets within the system. As a result, billing and payment processes need to be managed manually or through offline methods, which may increase workload and reduce overall efficiency.
+Future Enhancements:
+To overcome the existing limitations and enhance system performance, several future improvements have been proposed. One important enhancement is the development of a mobile application for both Android and iOS platforms. This mobile application would allow team members, assignees, and project management staff to access the system anytime and anywhere using their smartphones, making project management services more convenient and user-friendly. Another significant enhancement is the integration of an AI-based symptom checker. This feature would assist team members by analyzing their symptoms and providing preliminary medical suggestions, helping them decide whether immediate medical attention is required. Additionally, integration with insurance providers is planned as a future enhancement. This integration would enable cashless treatment facilities and streamline the insurance claim process, reducing paperwork and improving transparency between project managements, team members, and insurance companies.
+CHAPTER 8
+Conclusion
+The Employee Task & Project Management System Employee Task & Project Management System provides a comprehensive, efficient, and user-friendly platform for managing software engineering services in a digital environment. The system is designed to simplify essential project management operations such as appointment scheduling, sprint backlog management, and team member record handling, making the overall software engineering process more organized and accessible. It allows team members to easily book appointments, access sprint backlog services, and manage their software engineering information online, reducing the need for manual processes. At the same time, the system offers robust and secure tools for administrators to efficiently manage project management resources, staff, and data. Overall, this project demonstrates an effective and reliable solution for modern digital software engineering, improving operational efficiency, enhancing team member experience, and supporting the growing demand for technology-driven software engineering services.
+CHAPTER9
+References and Bibliography
+All the references listed below were used to develop and design this website and were also used for documentation. Weare thankful to each and every person who helped us and supported us for this project completion.
+Books:-
+Chaffey, Dave
+Krug, Steve
+Libraries and Server:-
+Angular AND React.js
+Websites:-
+React Documentation - https://react.dev/
+Express.js Guide - https://expressjs.com/
+PostgreSQL Documentation - https://www.postgresql.org/
+Tailwind CSS - https://tailwindcss.com/

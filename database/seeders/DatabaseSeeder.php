@@ -31,61 +31,61 @@ class DatabaseSeeder extends Seeder
 
         // 2. Create Users
         $admin = User::create([
-            'name' => 'Sarah Admin',
+            'name' => 'Pooja Sharma',
             'email' => 'admin@etpms.com',
             'password' => Hash::make('password'),
             'role' => 'Admin',
             'designation' => 'CTO / System Lead',
             'department' => 'Management',
-            'avatar' => 'https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah',
+            'avatar' => '/avatars/pooja.jpg',
             'bio' => 'System Administrator overseeing company projects and team workflows.',
             'is_active' => true,
         ]);
 
         $manager = User::create([
-            'name' => 'Michael Scott',
+            'name' => 'Rajesh Kumar',
             'email' => 'manager@etpms.com',
             'password' => Hash::make('password'),
             'role' => 'Project Manager',
             'designation' => 'Lead Project Manager',
             'department' => 'Product Delivery',
-            'avatar' => 'https://api.dicebear.com/7.x/avataaars/svg?seed=Michael',
+            'avatar' => '/avatars/rajesh.jpg',
             'bio' => 'Agile Scrum Master managing sprints and developer roadmaps.',
             'is_active' => true,
         ]);
 
         $dev = User::create([
-            'name' => 'David Miller',
+            'name' => 'Arjun Verma',
             'email' => 'dev@etpms.com',
             'password' => Hash::make('password'),
             'role' => 'Developer',
             'designation' => 'Senior Full Stack Engineer',
             'department' => 'Backend Engineering',
-            'avatar' => 'https://api.dicebear.com/7.x/avataaars/svg?seed=David',
+            'avatar' => '/avatars/arjun.jpg',
             'bio' => 'Laravel & MongoDB specialist building core API components.',
             'is_active' => true,
         ]);
 
         $qa = User::create([
-            'name' => 'Emily Watson',
+            'name' => 'Sneha Patel',
             'email' => 'qa@etpms.com',
             'password' => Hash::make('password'),
             'role' => 'QA / Reporter',
             'designation' => 'Lead QA Specialist',
             'department' => 'Quality Assurance',
-            'avatar' => 'https://api.dicebear.com/7.x/avataaars/svg?seed=Emily',
+            'avatar' => '/avatars/sneha.jpg',
             'bio' => 'Testing issues, verifying bug fixes, and reporting edge cases.',
             'is_active' => true,
         ]);
 
         $alex = User::create([
-            'name' => 'Alex Rivera',
+            'name' => 'Rohan Mehta',
             'email' => 'alex@etpms.com',
             'password' => Hash::make('password'),
             'role' => 'Developer',
             'designation' => 'Frontend UI Engineer',
             'department' => 'Frontend Engineering',
-            'avatar' => 'https://api.dicebear.com/7.x/avataaars/svg?seed=Alex',
+            'avatar' => '/avatars/rohan.jpg',
             'bio' => 'Crafting responsive Livewire components and Alpine interfaces.',
             'is_active' => true,
         ]);
@@ -283,7 +283,7 @@ class DatabaseSeeder extends Seeder
         Comment::create([
             'issue_id' => $issue2->id,
             'user_id' => $manager->id,
-            'body' => 'Great work David! Please verify status persistence in MongoDB collection `issues`.',
+            'body' => 'Great work Arjun! Please verify status persistence in MongoDB collection `issues`.',
             'mentions' => [$dev->name],
         ]);
 
@@ -327,7 +327,7 @@ class DatabaseSeeder extends Seeder
             'user_id' => $dev->id,
             'type' => 'mentioned',
             'title' => 'Mentioned in Comment',
-            'message' => 'Michael Scott mentioned you in issue EMP-102.',
+            'message' => 'Rajesh Kumar mentioned you in issue EMP-102.',
             'link' => '/issues/EMP-102',
             'read_at' => null,
         ]);

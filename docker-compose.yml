@@ -1,0 +1,45 @@
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: etpms_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - etpms_mongodb_data:/data/db
+    networks:
+      - etpms_network
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: etpms_app
+    restart: unless-stopped
+    ports:
+      - "8080:8000"
+    volumes:
+      - .:/var/www/html
+      - etpms_vendor:/var/www/html/vendor
+    environment:
+      - APP_NAME=ETPMS
+      - APP_ENV=local
+      - APP_KEY=base64:u3wO1d/rY9X8Qe2e3+X7l0lO9JqWq7XvB2iG3k4l5m8=
+      - APP_DEBUG=true
+      - APP_URL=http://localhost:8080
+      - DB_CONNECTION=mongodb
+      - DB_HOST=mongodb
+      - DB_PORT=27017
+      - DB_DATABASE=etpms_db
+    depends_on:
+      - mongodb
+    networks:
+      - etpms_network
+
+volumes:
+  etpms_mongodb_data:
+  etpms_vendor:
+
+networks:
+  etpms_network:
+    driver: bridge

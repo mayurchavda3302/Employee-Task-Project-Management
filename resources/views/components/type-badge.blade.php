@@ -10,9 +10,9 @@ $config = match(trim($type ?? '')) {
 };
 @endphp
 
-<span {{ $attributes->merge(['class' => "inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-xs font-medium {$config['bg']} shadow-xs"]) }}>
-    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
+<span {{ $attributes->merge(['class' => "inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md text-[11px] font-semibold whitespace-nowrap flex-shrink-0 select-none {$config['bg']} shadow-xs"]) }}>
+    <svg class="w-3 h-3 fill-current flex-shrink-0" viewBox="0 0 24 24">
         <path d="{{ $config['icon'] }}"/>
     </svg>
-    {{ $config['label'] }}
+    <span>{{ $config['label'] }}</span>
 </span>

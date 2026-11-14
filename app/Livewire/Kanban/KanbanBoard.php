@@ -3,6 +3,7 @@
 namespace App\Livewire\Kanban;
 
 use Livewire\Component;
+use Livewire\Attributes\On;
 use App\Models\Project;
 use App\Models\Issue;
 use App\Models\User;
@@ -22,6 +23,12 @@ class KanbanBoard extends Component
         'updateIssueStatus' => 'updateIssueStatus',
     ];
 
+    #[On('refreshBoard')]
+    public function refreshBoard()
+    {
+        // Triggers full re-render of board
+    }
+
     public function mount($projectId = null)
     {
         if ($projectId) {
@@ -32,6 +39,15 @@ class KanbanBoard extends Component
         }
     }
 
+    public function resetFilters()
+    {
+        $this->search = '';
+        $this->assigneeFilter = '';
+        $this->priorityFilter = '';
+        $this->typeFilter = '';
+    }
+
+    #[On('updateIssueStatus')]
     public function updateIssueStatus($issueId, $newStatus)
     {
         $issue = Issue::find($issueId);

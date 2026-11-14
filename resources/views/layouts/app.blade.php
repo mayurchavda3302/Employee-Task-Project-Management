@@ -29,7 +29,41 @@
 
     <!-- Alpine.js & Livewire -->
     <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+
+    <style>
+        /* Modern sleek scrollbars */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+        .dark ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+        .board-scroll::-webkit-scrollbar {
+            height: 7px;
+        }
+        .board-scroll::-webkit-scrollbar-track {
+            background: rgba(226, 232, 240, 0.4);
+            border-radius: 9999px;
+        }
+        .dark .board-scroll::-webkit-scrollbar-track {
+            background: rgba(30, 41, 59, 0.4);
+        }
+    </style>
 
     @livewireStyles
 </head>
@@ -177,7 +211,7 @@
         </aside>
 
         <!-- Main Content Area -->
-        <main class="flex-1 overflow-y-auto bg-slate-50/50 dark:bg-slate-950 p-4 sm:p-6 md:p-8">
+        <main class="flex-1 overflow-y-auto bg-slate-50/50 dark:bg-slate-950 p-4 sm:p-6">
             {{ $slot }}
         </main>
     </div>

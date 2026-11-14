@@ -134,7 +134,7 @@
                         <div class="space-y-4">
                             <div>
                                 <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Status</label>
-                                <select wire:model.blur="status" wire:change="saveIssue" class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs font-bold">
+                                <select wire:model.live="status" wire:change="saveIssue" class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs font-bold">
                                     @foreach(['To Do', 'In Progress', 'In Review', 'Testing', 'Done'] as $st)
                                         <option value="{{ $st }}">{{ $st }}</option>
                                     @endforeach
@@ -143,7 +143,7 @@
 
                             <div>
                                 <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Priority</label>
-                                <select wire:model.blur="priority" wire:change="saveIssue" class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs font-bold">
+                                <select wire:model.live="priority" wire:change="saveIssue" class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs font-bold">
                                     @foreach(['Low', 'Medium', 'High', 'Critical'] as $pr)
                                         <option value="{{ $pr }}">{{ $pr }}</option>
                                     @endforeach
@@ -152,7 +152,7 @@
 
                             <div>
                                 <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Assignee</label>
-                                <select wire:model.blur="assignee_id" wire:change="saveIssue" class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs">
+                                <select wire:model.live="assignee_id" wire:change="saveIssue" class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs">
                                     <option value="">Unassigned</option>
                                     @foreach($users as $u)
                                         <option value="{{ $u->id }}">{{ $u->name }} ({{ $u->role }})</option>
@@ -163,11 +163,11 @@
                             <div class="grid grid-cols-2 gap-3">
                                 <div>
                                     <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Story Points</label>
-                                    <input type="number" wire:model.blur="story_points" wire:change="saveIssue" class="w-full px-3 py-1.5 bg-white dark:bg-slate-800 border rounded-lg text-xs font-bold">
+                                    <input type="number" wire:model.live="story_points" wire:change="saveIssue" class="w-full px-3 py-1.5 bg-white dark:bg-slate-800 border rounded-lg text-xs font-bold">
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold uppercase text-slate-400 mb-1">Estimated Hours</label>
-                                    <input type="number" step="0.5" wire:model.blur="estimated_hours" wire:change="saveIssue" class="w-full px-3 py-1.5 bg-white dark:bg-slate-800 border rounded-lg text-xs font-bold">
+                                    <input type="number" step="0.5" wire:model.live="estimated_hours" wire:change="saveIssue" class="w-full px-3 py-1.5 bg-white dark:bg-slate-800 border rounded-lg text-xs font-bold">
                                 </div>
                             </div>
                         </div>

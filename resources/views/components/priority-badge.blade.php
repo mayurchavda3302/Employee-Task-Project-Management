@@ -10,9 +10,9 @@ $config = match(trim($priority ?? '')) {
 };
 @endphp
 
-<span {{ $attributes->merge(['class' => "inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold border {$config['bg']}"]) }}>
-    <svg class="w-3 h-3 stroke-current fill-none stroke-[2.5]" viewBox="0 0 24 24">
+<span {{ $attributes->merge(['class' => "inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md text-[11px] font-semibold border whitespace-nowrap flex-shrink-0 select-none {$config['bg']}"]) }}>
+    <svg class="w-3 h-3 stroke-current fill-none stroke-[2.5] flex-shrink-0" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="{{ $config['icon'] }}"/>
     </svg>
-    {{ $priority }}
+    <span>{{ $priority }}</span>
 </span>
