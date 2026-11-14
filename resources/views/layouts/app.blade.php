@@ -89,17 +89,19 @@
             </a>
         </div>
 
-        <!-- Middle: Global Action (+ Create Issue Button) -->
-        <div class="flex items-center gap-3">
-            <button 
-                x-data
-                @click="$dispatch('open-create-issue-modal')"
-                class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-sm font-semibold rounded-lg shadow-sm hover:shadow transition-all duration-150"
-            >
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
-                <span>Create Issue</span>
-            </button>
-        </div>
+        <!-- Middle: Global Action (+ Create Issue Button - Only for Managers & Admins) -->
+        @if(Auth::user()->isManager())
+            <div class="flex items-center gap-3">
+                <button 
+                    x-data
+                    @click="$dispatch('open-create-issue-modal')"
+                    class="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-sm font-semibold rounded-lg shadow-sm hover:shadow transition-all duration-150"
+                >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
+                    <span>Create Issue</span>
+                </button>
+            </div>
+        @endif
 
         <!-- Right: Notification Bell & User Dropdown -->
         <div class="flex items-center gap-4">
